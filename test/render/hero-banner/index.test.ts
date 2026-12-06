@@ -27,7 +27,9 @@ test('hero accepts independent image and disconnects observers on unmount', () =
 	});
 	expect(view.getByAltText('Landscape')).not.toBeNull();
 	expect(view.getByRole('heading', { name: 'A banner' })).not.toBeNull();
-	expect(view.container.querySelector('.hero')?.getAttribute('style')).toContain('20rem');
+	expect(view.container.querySelector('.layout-hero-banner')?.getAttribute('style')).toContain(
+		'20rem'
+	);
 	view.unmount();
 	expect(disconnect).toHaveBeenCalled();
 });
