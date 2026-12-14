@@ -4,6 +4,7 @@ export type {
 	ClassValue,
 	ContainerQueryType,
 	GridMoleculeJustify,
+	LayoutFrameworkTone,
 	LayoutGravity,
 	LayoutLevel,
 	LayoutShape,
@@ -30,6 +31,11 @@ export type {
 	LandingNav,
 	LandingSection,
 	LandingStep,
+	LayoutFrameworkBlock,
+	LayoutFrameworkCard,
+	LayoutFrameworkLink,
+	LayoutFrameworkScore,
+	LayoutTimelineItem,
 	NavBarLink
 } from './object';
 export type { Preset } from './preset';

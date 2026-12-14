@@ -183,3 +183,28 @@ flowchart LR
   Template --> Page
   Html[html sectioning elements] --> Template
 ```
+
+## Framework layouts
+
+Arrangements of analytical frameworks (marketing, brand, content, education…). Every primitive
+takes `LayoutFrameworkBlock[]` (`type/object/framework-block`: id, title, hint, items, value,
+tone), renders each block with the `FrameworkBlock` molecule or a `block` snippet, and depends only
+on `html`, `theme`, `design-token` and layout itself, so any domain can use them without cycles.
+
+| Family            | Arrangement                                              | Typical frameworks                     |
+| ----------------- | -------------------------------------------------------- | -------------------------------------- |
+| `matrix-layout`   | N×M grid, row/column captions, axes                      | SWOT, BCG, Ansoff, PESTLE              |
+| `radial-layout`   | wheel, polygon or prism around a centre                  | 4P/7P, brand wheel, identity prism     |
+| `pyramid-layout`  | tiers widening down (or inverted)                        | Keller pyramid, Bloom, product ladder  |
+| `canvas-layout`   | zones on `grid-template-areas`                           | Business Model / Lean / Value canvases |
+| `flow-layout`     | sequence with arrows or a narrowing funnel               | AIDA, STP, funnel map                  |
+| `graph-layout`    | branching scenario: columns by depth, conditions, delays | warm-up scenarios, chatbot flows       |
+| `cards-layout`    | structured cards of labelled fields on `Grid`            | buyer persona, JTBD, media brief       |
+| `scale-layout`    | ratings on native `meter` with an average                | force intensity, audits, scores        |
+| `timeline-layout` | gantt, calendar by month or kanban by lane               | content calendar, media flowchart      |
+
+Pure computations live in `function/` (`resolve/radial-layout-points`,
+`serialize/radial-layout-polygon`, `transform/matrix-layout-rows`,
+`serialize/canvas-layout-areas`, `resolve/graph-layout-levels`, `count/scale-layout-summary`,
+`resolve/timeline-layout-span`). The formula-driven text editor is not a layout: it is
+`input/component/organism/structured-text-editor`.

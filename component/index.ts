@@ -11,6 +11,7 @@ export {
 	CenteredLayout,
 	ContainerQuery,
 	FeatureItems,
+	FrameworkBlock,
 	Grid,
 	NavBar,
 	OverlayLayout,
@@ -19,14 +20,23 @@ export {
 	StepList
 } from './molecule';
 export {
+	CanvasLayout,
+	CardsLayout,
 	CardsSection,
 	ComparisonSection,
 	DefinitionSection,
+	FlowLayout,
+	GraphLayout,
 	HeroBanner,
 	HeroSection,
+	MatrixLayout,
+	PyramidLayout,
+	RadialLayout,
 	ResultSection,
+	ScaleLayout,
 	SiteNavigationDrawer,
-	StepsSection
+	StepsSection,
+	TimelineLayout
 } from './organism';
 export { Landing } from './page';
 export {

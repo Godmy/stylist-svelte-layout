@@ -10,6 +10,7 @@ export type { TokenColumn } from './column';
 export type { ContainerQueryType } from './container-query-type';
 export type { TokenCursor } from './cursor';
 export type { TokenDensity } from './density';
+export type { LayoutFrameworkTone } from './framework-tone';
 export type { GridMoleculeJustify } from './grid-molecule-justify';
 export type { LayoutGravity } from './item-layout-gravity';
 export type { LayoutLevel } from './item-layout-level';
