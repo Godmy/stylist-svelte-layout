@@ -1,11 +1,14 @@
+import { useMessage } from '$stylist/localization/function/hook/use-message';
+import { LAYOUT_HERO_BANNER_MESSAGE } from '$stylist/layout/const/record/hero-banner-message';
 import type { RecipeHeroBanner } from '$stylist/layout/interface/recipe/hero-banner';
 export function createHeroBannerState(getProps: () => RecipeHeroBanner) {
+	const t = useMessage(LAYOUT_HERO_BANNER_MESSAGE);
 	const props = $derived(getProps());
 	const image = $derived(props['image']);
 	const heading = $derived(props['heading'] ?? '');
 	const label = $derived(props['label'] ?? image.alt);
 	const nextHref = $derived(props['nextHref'] ?? '#');
-	const nextLabel = $derived(props['nextLabel'] ?? 'Continue');
+	const nextLabel = $derived(props['nextLabel'] ?? t('next'));
 	const priority = $derived(props['priority'] ?? true);
 	const showDown = $derived(props['showDown'] ?? true);
 	const description = $derived(props['description'] ?? '');
@@ -43,13 +46,13 @@ export function createHeroBannerState(getProps: () => RecipeHeroBanner) {
 			return props.height ?? '32rem';
 		},
 		get panLabel() {
-			return props.panLabel ?? 'Banner: scroll horizontally to see the full image';
+			return props.panLabel ?? t('pan');
 		},
 		get leftLabel() {
-			return props.leftLabel ?? 'Scroll banner left';
+			return props.leftLabel ?? t('left');
 		},
 		get rightLabel() {
-			return props.rightLabel ?? 'Scroll banner right';
+			return props.rightLabel ?? t('right');
 		},
 		get image() {
 			return image;

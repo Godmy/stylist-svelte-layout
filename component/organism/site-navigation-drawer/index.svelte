@@ -1,4 +1,8 @@
 <script lang="ts">
+	import { useMessage } from '$stylist/localization/function/hook/use-message';
+	import { LAYOUT_SITE_NAVIGATION_DRAWER_MESSAGE } from '$stylist/layout/const/record/site-navigation-drawer-message';
+	const t = useMessage(LAYOUT_SITE_NAVIGATION_DRAWER_MESSAGE);
+
 	import HtmlDiv from '$stylist/html/component/organism/div/index.svelte';
 	import HtmlHeader from '$stylist/html/component/organism/header/index.svelte';
 	import HtmlButton from '$stylist/html/component/atom/button/index.svelte';
@@ -11,7 +15,7 @@
 		open,
 		links,
 		brand,
-		closeLabel = 'Close navigation menu',
+		closeLabel,
 		onClose,
 		class: className = ''
 	}: RecipeSiteNavigationDrawer = $props();
@@ -32,7 +36,7 @@
 		<HtmlButton
 			type="button"
 			class="layout-site-navigation-drawer__backdrop"
-			aria-label={closeLabel}
+			aria-label={closeLabel ?? t('close')}
 			onclick={close}
 		></HtmlButton>
 		<HtmlDiv
@@ -48,7 +52,7 @@
 				<HtmlButton
 					type="button"
 					class="layout-site-navigation-drawer__close"
-					aria-label={closeLabel}
+					aria-label={closeLabel ?? t('close')}
 					onclick={close}
 				>
 					<HtmlSpan class="layout-site-navigation-drawer__close-line"></HtmlSpan>

@@ -1,4 +1,8 @@
 <script lang="ts">
+	import { useMessage } from '$stylist/localization/function/hook/use-message';
+	import { LAYOUT_NAV_BAR_MESSAGE } from '$stylist/layout/const/record/nav-bar-message';
+	const t = useMessage(LAYOUT_NAV_BAR_MESSAGE);
+
 	import HtmlNav from '$stylist/html/component/organism/nav/index.svelte';
 	import HtmlDiv from '$stylist/html/component/organism/div/index.svelte';
 	import HtmlButton from '$stylist/html/component/atom/button/index.svelte';
@@ -14,7 +18,7 @@
 		actions,
 		languageControl,
 		themeToggle = true,
-		menuLabel = 'Open navigation menu',
+		menuLabel,
 		menuOpen = false,
 		onMenuOpen,
 		class: className = ''
@@ -38,7 +42,7 @@
 			<HtmlButton
 				type="button"
 				class="layout-nav-bar__menu-button"
-				aria-label={menuLabel}
+				aria-label={menuLabel ?? t('open')}
 				aria-expanded={menuOpen}
 				onclick={onMenuOpen}
 			>
