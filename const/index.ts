@@ -27,4 +27,9 @@ export {
 	TOKEN_ASPECT_RATIO,
 	TOKEN_CURSOR
 } from './map';
+export {
+	LAYOUT_HERO_BANNER_MESSAGE,
+	LAYOUT_NAV_BAR_MESSAGE,
+	LAYOUT_SITE_NAVIGATION_DRAWER_MESSAGE
+} from './record';
 export { SIDEBAR_COLLAPSED_WIDTH } from './value';
