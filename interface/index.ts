@@ -37,6 +37,7 @@ export type {
 	RecipeMatrixLayout,
 	RecipeNavBar,
 	RecipeOverlayLayout,
+	RecipePageHeader,
 	RecipePageShell,
 	RecipePyramidLayout,
 	RecipeRadialLayout,

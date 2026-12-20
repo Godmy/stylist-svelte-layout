@@ -23,6 +23,7 @@ export type { RecipeLandingTemplate } from './landing-template';
 export type { RecipeMatrixLayout } from './matrix-layout';
 export type { RecipeNavBar } from './nav-bar';
 export type { RecipeOverlayLayout } from './overlay-layout';
+export type { RecipePageHeader } from './page-header';
 export type { RecipePageShell } from './page-shell';
 export type { RecipePyramidLayout } from './pyramid-layout';
 export type { RecipeRadialLayout } from './radial-layout';

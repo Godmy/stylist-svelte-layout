@@ -15,6 +15,7 @@ export {
 	Grid,
 	NavBar,
 	OverlayLayout,
+	PageHeader,
 	SectionHeading,
 	SplitLayout,
 	StepList
